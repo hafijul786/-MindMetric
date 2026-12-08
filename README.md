@@ -103,7 +103,7 @@ The model is resolved relative to `backend/model.py`, so it does not depend on t
 python -m http.server 5500 --bind 127.0.0.1 --directory .\frontend
 ```
 
-Open the site at <http://127.0.0.1:5500>. The API health check is at <http://127.0.0.1:8000/> and interactive API documentation is at <http://127.0.0.1:8000/docs>.
+Open the site at <http://127.0.0.1:5500>. The frontend is configured to call the deployed API at <https://mindmetric-j7o3.onrender.com>; its health check is at <https://mindmetric-j7o3.onrender.com/> and interactive API documentation is at <https://mindmetric-j7o3.onrender.com/docs>. For fully local development, set the `api-base` meta value in `frontend/index.html` to `http://127.0.0.1:8000`.
 
 By default the API allows the local frontend origins on ports 5500 and 5501 (`127.0.0.1` and `localhost`). For another deployment origin, set `FRONTEND_ORIGINS` to a comma-separated allowlist and update the `api-base` meta value in `frontend/index.html`. Do not use wildcard origins for a deployed application. See [RUN_GUIDE.md](./RUN_GUIDE.md) for setup, API testing, troubleshooting, and one-click startup.
 
