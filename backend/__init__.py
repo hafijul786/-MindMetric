@@ -1,0 +1,1 @@
+"""MindMetric FastAPI backend package."""
